@@ -1,0 +1,89 @@
+.cart-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 10px 0;
+  border-bottom: 1px solid #d7dfe9;
+}
+
+.cart-product-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 20px;
+}
+
+.cart-item-details-container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.cart-product-title {
+  color: #171f46;
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.cart-product-brand {
+  color: #616e7c;
+  font-family: 'Roboto';
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.cart-quantity-container {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.quantity-controller-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  outline: none;
+}
+
+.quantity-controller-icon {
+  color: #0b69ff;
+  font-size: 20px;
+}
+
+.cart-quantity {
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-weight: 500;
+  color: #171f46;
+  margin: 0 10px;
+}
+
+.cart-price-remove-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.cart-total-price {
+  color: #0b69ff;
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.remove-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  outline: none;
+}
+
+.remove-icon {
+  color: #ff0b37;
+  font-size: 20px;
+}

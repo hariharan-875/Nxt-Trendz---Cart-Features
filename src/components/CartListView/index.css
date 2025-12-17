@@ -1,0 +1,24 @@
+.cart-list-view-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.cart-items-list {
+  list-style-type: none;
+  padding-left: 0;
+  margin-bottom: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .cart-list-view-container {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .cart-items-list {
+    width: 65%;
+    margin-right: 24px;
+  }
+}
